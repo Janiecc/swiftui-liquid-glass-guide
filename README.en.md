@@ -56,3 +56,13 @@ Corrections, reproducible examples and observations from real devices are welcom
 Created by Janie | AI-assisted technical collaboration: GPT: Gavin, Codex, DeepSeek.
 
 *Good motion is not about adding more animations. It is about making every change belong to the right layer.*
+
+## Copyright & Usage
+
+© 2026 Janie. All rights reserved.
+
+Personal learning, technical discussion, and reasonable quotations with attribution are welcome. Except as permitted by applicable law or GitHub's Terms of Service, full reproduction, republication, or commercial distribution of this guide's original content and experimental images requires prior permission.
+
+This repository shares technical experience only. It does not grant a license to Gavanie's source code, original UI designs, or animation implementations.
+
+Third-party materials and trademarks belong to their respective rights holders.
