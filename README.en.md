@@ -66,3 +66,5 @@ Personal learning, technical discussion, and reasonable quotations with attribut
 This repository shares technical experience only. It does not grant a license to Gavanie's source code, original UI designs, or animation implementations.
 
 Third-party materials and trademarks belong to their respective rights holders.
+
+Some experimental screenshots contain third-party images used to demonstrate material effects whose original authors or licensing sources have not yet been identified. We claim no copyright over those materials. If you are a rights holder and believe an image infringes your rights, please contact the author via [Issues](https://github.com/Janiecc/swiftui-liquid-glass-guide/issues). We will promptly review your request and remove or replace the relevant image as appropriate.
